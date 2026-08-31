@@ -12,5 +12,7 @@ print()
 print("问卷调查结果")
 print("="*30)
 print(f"姓名：{name}")
+if age < 18:
+    print("年龄小于18岁")
 print(f"工龄：{years}")
 print(f"从出生开始在南大工作的时间占比：{percent:.2f}")
